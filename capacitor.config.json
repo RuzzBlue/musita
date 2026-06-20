@@ -1,0 +1,8 @@
+{
+  "appId": "com.musita.rune",
+  "appName": "Musita",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
